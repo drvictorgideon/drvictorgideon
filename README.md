@@ -1,9 +1,5 @@
-<a href="https://imgchest.com/p/bp45wp2zg45"><img src="https://cdn.imgchest.com/files/c780fc6f365d.png"></a>
+Bodily 18 ;; He/Him only ;; mostly namefluid on the internet
 
-‎ㅤBofurㅤ◞ㅤ Myersㅤ◞ㅤ Flyntㅤ◞ㅤ names on prnsccㅤㅤ;;ㅤㅤHe/Him onlyㅤㅤ,,ㅤㅤDE/ENㅤㅤ;; 
+Many characters in the very flesh (check out pronounscc or rentry / greymountains) .
 
-‎ㅤCheck out rentryㅤforㅤmore information . 
-
-‎ㅤBofur & The Shape in the very flesh & always looking for mediamates ,, especially the company !
-
-<a href="https://imgchest.com/p/9p4npw3mzyn"><img src="https://cdn.imgchest.com/files/84787fda55cf.png"></a>
+I’ve given up on figuring repositories out for now, sorry !
